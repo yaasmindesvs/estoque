@@ -1,4 +1,4 @@
-package com.anm.estoque.controller.repository;
+package com.anm.estoque.repository;
 
 import org.springframework.data.repository.CrudRepository;
 
